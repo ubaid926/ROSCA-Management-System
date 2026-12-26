@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: 'Inter', sans-serif;
+  --font-urdu: 'Noto Naskh Arabic', 'Tahoma', sans-serif;
+}
+
+body {
+  background-color: #140C09;
+  color: #EBD9C6;
+  font-family: var(--font-inter);
+  overflow-x: hidden;
+}
+
+.font-urdu {
+  font-family: var(--font-urdu);
+  line-height: 1.8;
+}
+
+/* Glassmorphism Brown Theme */
+.mocha-glass {
+  background: rgba(31, 19, 14, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(200, 141, 81, 0.18);
+}
+
+.mocha-glass-hover:hover {
+  background: rgba(42, 26, 20, 0.85);
+  border-color: rgba(200, 141, 81, 0.35);
+  box-shadow: 0 10px 30px -10px rgba(200, 141, 81, 0.2);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #140C09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #38231B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C88D51;
+}
+
+/* RTL Helpers */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .space-x-reverse > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
